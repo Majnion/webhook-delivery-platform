@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Private learning files (not part of the portfolio)
+.agents/
+AGENTS.md
